@@ -84,6 +84,16 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+            <section className="section" style={{ background: "var(--color-warm-cream)" }}>
+        <div className="container-custom max-w-3xl text-center">
+          <p className="section-label">Who are you supporting?</p>
+          <h2 className="section-title">Rural women and Khasi heritage</h2>
+          <div className="divider mx-auto" />
+          <p className="text-base leading-relaxed" style={{ color: "var(--color-mid-text)" }}>
+            When you choose ANNGIE, you support a rural women-led enterprise in Meghalaya. Your purchase helps strengthen local women&apos;s livelihoods and celebrates Khasi culture, food traditions, and knowledge rooted in the Khasi Hills.
+          </p>
+        </div>
+      </section>
 
       <section className="section" style={{ background: "var(--color-dark-text)" }}>
         <div className="container-custom">
