@@ -48,10 +48,10 @@ export default function HomePage() {
               </div>
               <div className="grid grid-rows-2 gap-3">
                 <div className="relative rounded-3xl overflow-hidden aspect-[4/2.4] bg-white">
-                  <Image src="/images/khasi-culture.jpg" alt="A child in Khasi traditional attire at a cultural gathering" fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
+                  <Image src="/images/khasi-culture.jfif" alt="A child in Khasi traditional attire at a cultural gathering" fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
                 </div>
                 <div className="relative rounded-3xl overflow-hidden aspect-[4/2.4] bg-white">
-                  <Image src="/images/khasi-women-extra.jpg" alt="A woman holding pineapples in a rural field" fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
+                  <Image src="/images/khasi-women-extra.jfif" alt="A woman holding pineapples in a rural field" fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
                 </div>
               </div>
             </div>
@@ -75,8 +75,8 @@ export default function HomePage() {
           <div className="grid md:grid-cols-3 gap-6">
             {[
               { src: "/images/pineapple-vendor.jpg", alt: "Pineapple seller at a roadside stall on the Guwahati–Shillong Highway", label: "Pineapple" },
-              { src: "/images/mulberry.jpg", alt: "Fresh mulberries gathered in hands", label: "Mulberry" },
-              { src: "/images/bamboo-shoot.jpg", alt: "Fresh bamboo shoots", label: "Bamboo shoot" },
+              { src: "/images/mulberry.jfif", alt: "Fresh mulberries gathered in hands", label: "Mulberry" },
+              { src: "/images/bamboo-shoot.jfif", alt: "Fresh bamboo shoots", label: "Bamboo shoot" },
             ].map((item) => <figure key={item.label} className="rounded-3xl overflow-hidden bg-white shadow-sm">
               <div className="relative aspect-[4/3]"><Image src={item.src} alt={item.alt} fill className="object-cover" sizes="(max-width: 768px) 100vw, 33vw" /></div>
               <figcaption className="p-4 font-semibold" style={{ color: "var(--color-dark-text)" }}>{item.label}</figcaption>
