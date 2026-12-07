@@ -41,15 +41,46 @@ export default function HomePage() {
             </p>
             <Link href="/our-story" className="inline-flex items-center gap-2 font-semibold" style={{ color: "var(--color-brand-red)" }}>Read the full story <ArrowRight className="w-4 h-4" /></Link>
           </div>
-          <div className="relative max-w-md mx-auto w-full">
-            <div className="relative rounded-3xl overflow-hidden aspect-[4/5] bg-white">
-              <Image src="/images/founder-illustration.png" alt="Illustration from the ANNGIE catalogue showing a woman gathering produce" fill className="object-contain p-6" sizes="(max-width: 768px) 100vw, 50vw" />
+          <div className="relative max-w-xl mx-auto w-full">
+            <div className="grid grid-cols-2 gap-3">
+              <div className="relative rounded-3xl overflow-hidden aspect-[4/5] bg-white">
+                <Image src="/images/rural-women.jpg" alt="Women in a rural Meghalaya farming community" fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
+              </div>
+              <div className="grid grid-rows-2 gap-3">
+                <div className="relative rounded-3xl overflow-hidden aspect-[4/2.4] bg-white">
+                  <Image src="/images/khasi-culture.jpg" alt="A child in Khasi traditional attire at a cultural gathering" fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
+                </div>
+                <div className="relative rounded-3xl overflow-hidden aspect-[4/2.4] bg-white">
+                  <Image src="/images/khasi-women-extra.jpg" alt="A woman holding pineapples in a rural field" fill className="object-cover" sizes="(max-width: 768px) 50vw, 25vw" />
+                </div>
+              </div>
             </div>
             <div className="absolute -bottom-5 -left-4 glass-card p-4 rounded-2xl">
               <p className="text-xs font-semibold uppercase tracking-wide mb-1" style={{ color: "var(--color-leaf-green)" }}>Established</p>
               <p className="text-3xl font-bold" style={{ fontFamily: "var(--font-serif)", color: "var(--color-dark-text)" }}>2022</p>
               <p className="text-xs" style={{ color: "var(--color-mid-text)" }}>Meghalaya, India</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section" style={{ background: "var(--color-warm-cream-dark)" }}>
+        <div className="container-custom">
+          <div className="max-w-3xl mx-auto text-center mb-10">
+            <p className="section-label">From Meghalaya</p>
+            <h2 className="section-title">Local ingredients, close to their roots</h2>
+            <div className="divider mx-auto" />
+            <p className="text-base leading-relaxed" style={{ color: "var(--color-mid-text)" }}>Every purchase helps support women in rural Meghalaya, strengthening local livelihoods and celebrating the food traditions and knowledge they carry forward.</p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-6">
+            {[
+              { src: "/images/pineapple-vendor.jpg", alt: "Pineapple seller at a roadside stall on the Guwahati–Shillong Highway", label: "Pineapple" },
+              { src: "/images/mulberry.jpg", alt: "Fresh mulberries gathered in hands", label: "Mulberry" },
+              { src: "/images/bamboo-shoot.jpg", alt: "Fresh bamboo shoots", label: "Bamboo shoot" },
+            ].map((item) => <figure key={item.label} className="rounded-3xl overflow-hidden bg-white shadow-sm">
+              <div className="relative aspect-[4/3]"><Image src={item.src} alt={item.alt} fill className="object-cover" sizes="(max-width: 768px) 100vw, 33vw" /></div>
+              <figcaption className="p-4 font-semibold" style={{ color: "var(--color-dark-text)" }}>{item.label}</figcaption>
+            </figure>)}
           </div>
         </div>
       </section>
