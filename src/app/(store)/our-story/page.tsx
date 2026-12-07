@@ -29,7 +29,7 @@ export default function OurStoryPage() {
             <p className="text-base leading-relaxed mb-5" style={{ color: "var(--color-mid-text)" }}>ANNGIE makes fruit jams, squashes and ready-to-serve beverages with locally available seasonal fruits such as pineapple, mulberry, peach and plum. Working with seasonal produce brings the flavours of the region into products made to be shared.</p>
             <p className="text-base leading-relaxed" style={{ color: "var(--color-mid-text)" }}>The founder leads the enterprise&apos;s distribution and market engagement, carrying its products from Mawpon to Shillong and nearby urban markets while working to strengthen packaging and reach.</p>
           </div>
-          <div className="relative rounded-3xl overflow-hidden aspect-[4/5] bg-white"><Image src="/images/founder-illustration.png" alt="Catalogue illustration of a woman gathering produce" fill className="object-contain p-8" sizes="(max-width: 1024px) 100vw, 50vw" /></div>
+          <div className="relative rounded-3xl overflow-hidden aspect-[4/5] bg-white"><Image src="/images/rural-women.jpg" alt="Women in a rural Meghalaya farming community" fill className="object-cover" sizes="(max-width: 1024px) 100vw, 50vw" /></div>
         </div>
       </section>
 
@@ -39,45 +39,30 @@ export default function OurStoryPage() {
             <p className="section-label">People, place &amp; produce</p>
             <h2 className="section-title">A story shaped by the Khasi hills</h2>
             <div className="divider mx-auto" />
-            <p className="text-base leading-relaxed" style={{ color: "var(--color-mid-text)" }}>ANNGIE is based in the Khasi Hills, where local food traditions and a rich natural landscape are part of everyday life. Meghalaya&apos;s Biodiversity Board documents wild edible plants used in the Khasi and Jaintia Hills and profiles the perennial shrub <em>Clerodendrum colebrookianum</em>, known locally in Khasi as Dieng Jarem Kynthei. ANNGIE&apos;s catalogue focuses on seasonal fruits including pineapple, mulberry, peach and plum.</p>
+            <p className="text-base leading-relaxed" style={{ color: "var(--color-mid-text)" }}>ANNGIE is based in the Khasi Hills, where local food traditions and a rich natural landscape are part of everyday life. The enterprise works with seasonal produce such as pineapple and mulberry alongside regional ingredients like bamboo shoot. Every purchase helps support women in rural Meghalaya, strengthening local livelihoods and celebrating the food traditions and knowledge they carry forward.</p>
             <a href="https://megbiodiversity.nic.in/posters" target="_blank" rel="noreferrer" className="inline-flex mt-4 text-sm font-semibold underline underline-offset-4" style={{ color: "var(--color-leaf-green)" }}>Explore Meghalaya&apos;s biodiversity posters</a>
           </div>
 
-          <div className="grid lg:grid-cols-2 gap-6 items-stretch">
-            <figure className="rounded-3xl overflow-hidden bg-black shadow-sm">
-              <video className="w-full aspect-video object-cover" controls preload="metadata" playsInline poster="/images/hero.jpg" aria-label="Video shared by Angie Shirhabs">
-                <source src="/videos/anngie-story.mp4" type="video/mp4" />
-                Your browser does not support embedded video.
-              </video>
-              <figcaption className="px-5 py-4 text-sm bg-white" style={{ color: "var(--color-mid-text)" }}>A video shared by Angie Shirhabs.</figcaption>
-            </figure>
+          <figure className="rounded-3xl overflow-hidden bg-black shadow-sm max-w-4xl mx-auto">
+            <video className="w-full aspect-video object-cover" controls preload="metadata" playsInline poster="/images/hero.jpg" aria-label="Video shared by Angie Shirhabs">
+              <source src="/videos/anngie-story.mp4" type="video/mp4" />
+              Your browser does not support embedded video.
+            </video>
+            <figcaption className="px-5 py-4 text-sm bg-white" style={{ color: "var(--color-mid-text)" }}>A video shared by Angie Shirhabs.</figcaption>
+          </figure>
 
-            <div className="grid sm:grid-cols-2 gap-6">
-              <figure className="rounded-3xl overflow-hidden bg-white shadow-sm border" style={{ borderColor: "var(--color-border)" }}>
-                <div className="relative aspect-[2/3] bg-[var(--color-warm-cream)]">
-                  <Image unoptimized src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Khasi_Traditional_attire.jpg/960px-Khasi_Traditional_attire.jpg" alt="Khasi woman in traditional attire, as identified by the photographer" fill className="object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" />
-                </div>
-                <figcaption className="p-4 text-xs leading-relaxed" style={{ color: "var(--color-mid-text)" }}>
-                  Khasi traditional attire. Photo: <a className="underline" href="https://commons.wikimedia.org/wiki/File:Khasi_Traditional_attire.jpg" target="_blank" rel="noreferrer">Wann Majaw / Wikimedia Commons</a>, <a className="underline" href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>.
-                </figcaption>
-              </figure>
-              <figure className="rounded-3xl overflow-hidden bg-white shadow-sm border" style={{ borderColor: "var(--color-border)" }}>
-                <div className="relative aspect-[2/3] bg-[var(--color-warm-cream)]">
-                  <Image unoptimized src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Pitcher_Plant_of_Mawlynnong%2C_Meghalaya.jpg/960px-Pitcher_Plant_of_Mawlynnong%2C_Meghalaya.jpg" alt="Pitcher plant photographed in Mawlynnong, Meghalaya" fill className="object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" />
-                </div>
-                <figcaption className="p-4 text-xs leading-relaxed" style={{ color: "var(--color-mid-text)" }}>
-                  Pitcher plant in Mawlynnong. Photo: <a className="underline" href="https://commons.wikimedia.org/wiki/File:Pitcher_Plant_of_Mawlynnong,_Meghalaya.jpg" target="_blank" rel="noreferrer">Madhumita Das / Wikimedia Commons</a>, <a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>.
-                </figcaption>
-              </figure>
-              <figure className="rounded-3xl overflow-hidden bg-white shadow-sm border" style={{ borderColor: "var(--color-border)" }}>
-                <div className="relative aspect-[2/3] bg-[var(--color-warm-cream)]">
-                  <Image unoptimized src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Clerodendrum_colebrookianum_02.jpg/960px-Clerodendrum_colebrookianum_02.jpg" alt="Clerodendrum colebrookianum, a shrub profiled by the Meghalaya Biodiversity Board" fill className="object-contain" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw" />
-                </div>
-                <figcaption className="p-4 text-xs leading-relaxed" style={{ color: "var(--color-mid-text)" }}>
-                  <em>Clerodendrum colebrookianum</em>. This specimen was photographed at the Botanical Garden of the University of Zurich. Photo: <a className="underline" href="https://commons.wikimedia.org/wiki/File:Clerodendrum_colebrookianum_02.jpg" target="_blank" rel="noreferrer">Burkhard Mücke / Wikimedia Commons</a>, <a className="underline" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>.
-                </figcaption>
-              </figure>
-            </div>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+            {[
+              { src: "/images/rural-women.jpg", alt: "Women in a rural Meghalaya farming community", label: "Women of rural Meghalaya" },
+              { src: "/images/khasi-women-extra.jpg", alt: "A woman holding pineapples in a rural field", label: "Women and seasonal produce" },
+              { src: "/images/khasi-culture.jpg", alt: "A child in Khasi traditional attire at a cultural gathering", label: "Khasi culture" },
+              { src: "/images/pineapple-vendor.jpg", alt: "Pineapple seller at a roadside stall on the Guwahati–Shillong Highway", label: "Pineapple" },
+              { src: "/images/mulberry.jpg", alt: "Fresh mulberries gathered in hands", label: "Mulberry" },
+              { src: "/images/bamboo-shoot.jpg", alt: "Fresh bamboo shoots", label: "Bamboo shoot" },
+            ].map((item) => <figure key={item.label} className="rounded-3xl overflow-hidden bg-white shadow-sm border" style={{ borderColor: "var(--color-border)" }}>
+              <div className="relative aspect-[4/3] bg-[var(--color-warm-cream)]"><Image src={item.src} alt={item.alt} fill className="object-cover" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" /></div>
+              <figcaption className="p-4 font-semibold" style={{ color: "var(--color-dark-text)" }}>{item.label}</figcaption>
+            </figure>)}
           </div>
         </div>
       </section>
